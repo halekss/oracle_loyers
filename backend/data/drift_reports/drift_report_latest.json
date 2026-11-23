@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-16T10:17:48.811600+00:00",
+  "checked_at": "2026-11-23T11:27:27.981228+00:00",
   "status": "drift_detected",
   "reference_snapshot": "master_immo_final_b0223b8ef906.csv",
   "reference_snapshot_timestamp": "2026-10-20T10:21:37.492280+00:00",
